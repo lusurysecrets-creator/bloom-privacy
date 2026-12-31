@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bloom | Privacidade e eliminação de conta</title>
+  <style>
+    html { font: 100%/1.6 system-ui, sans-serif; color: #202622; background: #f7faf7; }
+    body { margin: 0; }
+    main { max-width: 46rem; margin: auto; padding: 1.75rem 1.25rem 3rem; }
+    header, section { margin-bottom: 1.75rem; }
+    h1, h2 { line-height: 1.2; }
+    a { color: #185b39; }
+    .notice { border-left: .25rem solid #b46616; padding-left: .75rem; }
+    #eliminar-conta { padding: 1rem 1.25rem; background: #e8f4eb; border-radius: .75rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Política de privacidade da Bloom</h1>
+      <p>Última atualização: 31 de dezembro de 2026.</p>
+      <p>Programador no Google Play: <strong>Lusury Studio</strong>. Contacto de privacidade: <a href="mailto:info@lusurystudio.com">info@lusurystudio.com</a>.</p>
+      <nav aria-label="Nesta página"><a href="#eliminar-conta">Pedir a eliminação da conta e dos dados</a></nav>
+    </header>
+
+    <section>
+      <h2>Diário e confirmação de idade</h2>
+      <p>A Bloom destina-se a pessoas com 18 anos ou mais. Podes usar o diário sem conta. A Bloom guarda no dispositivo a confirmação de idade e os registos de alimentação, água e objetivos. Não sincroniza o diário com a conta. As cópias de segurança do Android podem incluir dados locais da app, consoante as definições do dispositivo. Se escolheres partilhar um resumo nutricional com Bloom AI, esse resumo é enviado para processar o teu pedido.</p>
+      <p>Para mostrar imagens de alimentos de exemplo, a app carrega fotografias alojadas no Unsplash. O servidor de imagens recebe dados técnicos da ligação, como o endereço IP. A Bloom não envia os teus registos do diário nesse pedido.</p>
+    </section>
+
+    <section>
+      <h2>Conta e perfil</h2>
+      <p>Quando crias uma conta, a Bloom usa o teu endereço de email e dados de autenticação para registar a conta, iniciar sessão e recuperar o acesso. A Supabase fornece autenticação e armazenamento do perfil. A Bloom verifica a tua idade através da data de nascimento guardada no perfil quando usas Bloom AI. Podes também guardar altura e peso no perfil adulto. O nome de apresentação e a fotografia que escolhes da galeria são opcionais e servem para personalizar a conta.</p>
+      <p>A conta tem também um identificador de convite. Se partilhares uma mensagem de convite ou de progresso pela app, o nome de apresentação que escolheste e esse identificador podem acompanhar a mensagem ou o link. A fotografia de perfil não acompanha o link.</p>
+    </section>
+
+    <section>
+      <h2>Bloom AI</h2>
+      <p>Quando utilizas Bloom AI e autorizas o envio, as perguntas, o contexto da conversa e o resumo nutricional que escolheres incluir são enviados através do servidor da Bloom para o Google Gemini, para gerar uma resposta. A data de nascimento, a altura e o peso do perfil não são acrescentados ao pedido enviado ao Gemini. Não incluas dados que te identifiquem nem informações médicas sensíveis nas mensagens.</p>
+      <p>A Bloom guarda um contador de pedidos associado à conta para aplicar o limite diário. O contador não inclui o texto das conversas. A Bloom solicita ao Gemini que não guarde a interação através da opção disponibilizada pela API, mas essa opção não altera os <a href="https://ai.google.dev/gemini-api/terms">termos do Gemini</a>. O tratamento pelo Google depende do plano e dos termos aplicáveis; o serviço gratuito pode usar pedidos e respostas para melhorar os seus produtos. Podes retirar o consentimento para novos pedidos e limpar a conversa na app.</p>
+    </section>
+
+    <section>
+      <h2>Subscrições</h2>
+      <p>O Google Play processa os pagamentos Android. A Bloom usa a RevenueCat para consultar as opções de subscrição, verificar o acesso ao Bloom Plus e restaurar compras. A RevenueCat trata o identificador da conta Bloom e dados de compras e subscrições. Também pode determinar o país aproximado a partir do endereço IP, sem recolher localização GPS para esse fim. A Bloom não recebe o número completo do cartão usado no Google Play.</p>
+    </section>
+
+    <section>
+      <h2>Proteção dos dados</h2>
+      <p>Os pedidos aos serviços da Bloom, ao Google Gemini e à RevenueCat são transmitidos por ligações HTTPS. O acesso aos perfis pela app requer autenticação e está limitado aos dados da própria conta.</p>
+    </section>
+
+    <section>
+      <h2>Retenção e escolhas</h2>
+      <p>Podes apagar os dados do perfil adulto sem apagar a conta. A eliminação da conta remove a conta de autenticação, os perfis adulto e de identidade (incluindo fotografia e identificador de convite) e o contador de uso da IA dos sistemas ativos da Bloom. Se pedires a eliminação pela app, a Bloom tenta também limpar o diário e a sessão no dispositivo usado. Um pedido por email não apaga dados no teu dispositivo. Para os remover, podes limpar o armazenamento da Bloom nas definições do Android.</p>
+      <p>Apagar a conta Bloom não cancela a subscrição. A eliminação feita na app não apaga automaticamente o registo de compras mantido pela RevenueCat. Quando tratamos um pedido de eliminação por email, apagamos também esse registo, se existir. O Google Play mantém os seus próprios registos de pagamento, de acordo com as regras da Google, e os pedidos já processados pelo Gemini seguem os termos da Google. Para exercer direitos de privacidade, pedir a eliminação do registo na RevenueCat ou esclarecer o tratamento dos teus dados, escreve para <a href="mailto:info@lusurystudio.com">info@lusurystudio.com</a>.</p>
+    </section>
+
+    <section id="eliminar-conta" aria-labelledby="eliminar-conta-titulo">
+      <h2 id="eliminar-conta-titulo">Pedir a eliminação da conta Bloom</h2>
+      <p><strong>Fora da app:</strong> <a href="mailto:info@lusurystudio.com?subject=Pedido%20de%20elimina%C3%A7%C3%A3o%20da%20conta%20Bloom">envia um pedido por email para info@lusurystudio.com</a>. Envia-o a partir do endereço associado à tua conta Bloom, se possível, e indica que queres eliminar a conta e os dados associados. Não precisas de reinstalar a app. Nunca envies a tua palavra-passe, códigos de acesso ou dados de pagamento.</p>
+      <p>Se já não tiveres acesso ao endereço associado à conta, explica isso no pedido para que o suporte possa indicar como confirmar a titularidade.</p>
+      <p><strong>O que acontece a seguir:</strong> enviamos uma mensagem para o endereço registado na conta Bloom para confirmar que o pedido é teu. Depois da tua confirmação, eliminamos a conta e os dados indicados acima e avisamos-te por email. Respondemos no prazo máximo de 30 dias. Verifica também a pasta de spam.</p>
+      <p><strong>Na app:</strong> inicia sessão, abre <strong>Conta</strong> (<em>Account</em>), seleciona <strong>Delete account and data</strong> e confirma a eliminação.</p>
+      <p><strong>Se tiveres uma subscrição ativa:</strong> cancela-a nas <a href="https://play.google.com/store/account/subscriptions">subscrições do Google Play</a> para evitar novas cobranças. Apagar a conta Bloom não cancela a subscrição.</p>
+    </section>
+  </main>
+</body>
+</html>
